@@ -1,4 +1,4 @@
-# 🎨 Mandala Courbes Tournantes - Dessin 95
+# 🎨 Mandala Courbes Tournantes
 
 Un magnifique mandala génératif créé avec **p5.js**, combinant des formes géométriques complexes, des spirales hypnotiques et une riche palette de couleurs vives.
 
@@ -100,15 +100,3 @@ Création inspirée par les mandalas géométriques et les courbes mathématique
 - Tous les fichiers téléchargés sont créés localement dans votre navigateur (pas d'upload)
 - Les noms des fichiers exportés incluent automatiquement l'extension (.png ou .svg)
 
-## 🎯 Idées d'utilisation
-
-- Imprimer et encadrer comme art décoration
-- Utiliser comme wallpaper ou fond d'écran
-- Créer des variations en modifiant les paramètres
-- Importer le SVG dans des logiciel de design pour des modifications avancées
-- Créer des animations basées sur ce design
-- Utiliser comme motif pour du textile ou de la céramique
-
----
-
-**Profitez bien de votre mandala ! 🌟✨**
